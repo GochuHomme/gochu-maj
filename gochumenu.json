@@ -1,8 +1,8 @@
 {
-  "versionCode": 3,
-  "versionName": "0.2.0",
-  "notes": "Placards, budget réel, prix relevés, rayons repliables, Mes recettes, mises à jour intégrées.",
-  "apk": "https://raw.githubusercontent.com/GochuHomme/gochu-maj/main/gochumenu/gochumenu-0.2.0.apk",
-  "sha256": "db616ff3f825074f81ec227352e77794d469f7ad9385183d23a72c90d55172f0",
+  "versionCode": 4,
+  "versionName": "0.2.1",
+  "notes": "Cette version sert à vérifier que la mise à jour depuis l'appli marche sur ton téléphone.",
+  "apk": "https://raw.githubusercontent.com/GochuHomme/gochu-maj/main/gochumenu/gochumenu-0.2.1.apk",
+  "sha256": "18d2e3aaecc7db9bb57fbb54ff54e2743cbc30c8142c1d70efcdbe49eb34eb03",
   "octets": 3131153
 }
