@@ -1,10 +1,10 @@
 {
-  "versionCode": 5,
-  "versionName": "1.5",
-  "notes": "Les mises à jour se font maintenant depuis l'appli, sans APK à télécharger.",
-  "apk": "https://raw.githubusercontent.com/GochuHomme/gochu-maj/main/neuf/neuf-1.5-5.maj",
+  "versionCode": 6,
+  "versionName": "1.6",
+  "notes": "Neuf s'appelle maintenant Gochudoku. Cinq nouveaux niveaux, de 11 à 15, en Classique et en Killer. Si tu étais bloqué à 10, tu reprends à 11.",
+  "apk": "https://raw.githubusercontent.com/GochuHomme/gochu-maj/main/neuf/neuf-1.6-6.maj",
   "chiffre": true,
-  "sha256": "8c6e12e3dc1105c9f739b0fb8ebed94ecb62f34e2edae8984287e7f606e2b05f",
-  "octets": 1369230,
+  "sha256": "760323ae14a3233c67cebe1684884da6f8d8e5d642e970a0434aab8993dd0901",
+  "octets": 1420150,
   "signature": "ae471723d8d937c7e21d99db0d2e68e013f6b699c5ec829a7e5f42fd5c23e50d"
 }
