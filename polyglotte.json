@@ -1,0 +1,10 @@
+{
+  "versionCode": 3,
+  "versionName": "2.1",
+  "notes": "Les mises à jour se font maintenant depuis l'appli, sans APK à télécharger.",
+  "apk": "https://raw.githubusercontent.com/GochuHomme/gochu-maj/main/polyglotte/polyglotte-2.1-3.maj",
+  "chiffre": true,
+  "sha256": "322f2959453a2d895597beb68354557e968a0ffde06f0a4f7ec4a5c6e98681e7",
+  "octets": 34344735,
+  "signature": "b4d6ae6bee8ef039d9d4d02f3009c6b6967ddeb3d041e4a2448fa5a39c2c56e7"
+}
