@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "0.2.1",
-  "notes": "Cette version sert à vérifier que la mise à jour depuis l'appli marche sur ton téléphone.",
-  "apk": "https://raw.githubusercontent.com/GochuHomme/gochu-maj/main/gochumenu/gochumenu-0.2.1.apk",
-  "sha256": "18d2e3aaecc7db9bb57fbb54ff54e2743cbc30c8142c1d70efcdbe49eb34eb03",
-  "octets": 3131153
+  "versionCode": 5,
+  "versionName": "0.3.0",
+  "notes": "Favoris : un cœur sur chaque recette et un onglet pour les retrouver. J'aime ou j'aime pas, chacun le sien : les prochains menus en tiennent compte. Les pouces remplacent les étoiles, vos notes sont gardées.",
+  "apk": "https://raw.githubusercontent.com/GochuHomme/gochu-maj/main/gochumenu/gochumenu-0.3.0.apk",
+  "sha256": "50f1f233d53cdfc76a325410e4a17819899b99a8cbb8fb4cd2720819d2992cf9",
+  "octets": 3081753
 }
