@@ -1,0 +1,10 @@
+{
+  "versionCode": 11,
+  "versionName": "0.10",
+  "notes": "Les mises à jour se font maintenant depuis l'appli, sans APK à télécharger.",
+  "apk": "https://raw.githubusercontent.com/GochuHomme/gochu-maj/main/gochutheque/gochutheque-0.10-11.maj",
+  "chiffre": true,
+  "sha256": "4e5a265d2c42c7c8e93a806fc806c005a8b098e765c41a239ad5a0cdad296279",
+  "octets": 26154709,
+  "signature": "b311690d7aba78ccb33ef0107ae52bfa231ddc3e18c1b075b53aea2cd5c854f2"
+}
