@@ -1,0 +1,10 @@
+{
+  "versionCode": 5,
+  "versionName": "1.5",
+  "notes": "Les mises à jour se font maintenant depuis l'appli, sans APK à télécharger.",
+  "apk": "https://raw.githubusercontent.com/GochuHomme/gochu-maj/main/neuf/neuf-1.5-5.maj",
+  "chiffre": true,
+  "sha256": "8c6e12e3dc1105c9f739b0fb8ebed94ecb62f34e2edae8984287e7f606e2b05f",
+  "octets": 1369230,
+  "signature": "ae471723d8d937c7e21d99db0d2e68e013f6b699c5ec829a7e5f42fd5c23e50d"
+}
