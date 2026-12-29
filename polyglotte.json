@@ -1,10 +1,10 @@
 {
-  "versionCode": 4,
-  "versionName": "2.1.1",
-  "notes": "Appli plus légère à télécharger, rien d'autre ne change.",
-  "apk": "https://raw.githubusercontent.com/GochuHomme/gochu-maj/main/polyglotte/polyglotte-2.1.1-4.maj",
+  "versionCode": 5,
+  "versionName": "2.2",
+  "notes": "Polyglotte s'appelle maintenant Gochuglotte. Rien d'autre ne change, ta progression est conservée.",
+  "apk": "https://raw.githubusercontent.com/GochuHomme/gochu-maj/main/polyglotte/polyglotte-2.2-5.maj",
   "chiffre": true,
-  "sha256": "7db2475ffd0a2ef087fcd1f1ba35ea8458e9982614e78caa7e101074974d6701",
-  "octets": 14218847,
+  "sha256": "05bfc88bfd409d388a8e0d92f2f2db7dd48292b90039f1406ae0ba3ef2723217",
+  "octets": 14218963,
   "signature": "b4d6ae6bee8ef039d9d4d02f3009c6b6967ddeb3d041e4a2448fa5a39c2c56e7"
 }
