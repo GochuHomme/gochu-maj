@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "0.4.0",
-  "notes": "14 nouvelles recettes, avec des émincés, de l'effiloché, des lardons et des râpés végétaux. 17 prix vus en magasin remplacent des estimations. Les menus varient davantage dans la limite du budget. À installer sur les deux téléphones avant de proposer une nouvelle semaine.",
-  "apk": "https://raw.githubusercontent.com/GochuHomme/gochu-maj/main/gochumenu/gochumenu-0.4.0.apk",
-  "sha256": "9950f7f28a7abf6a02651e3a7baf063841d1032c8b12e2d6bde80ab4e3128a8c",
-  "octets": 3104017
+  "versionCode": 7,
+  "versionName": "0.5.0",
+  "notes": "Nouveau : l'appli lit les tickets Carrefour en PDF, directement sur le téléphone. Elle met les prix à jour et propose les produits rachetés souvent, dans Courses, menu ⋮, « Nos habituels et tickets ». On peut aussi partager un PDF vers GochuMenu. À installer sur les deux téléphones.",
+  "apk": "https://raw.githubusercontent.com/GochuHomme/gochu-maj/main/gochumenu/gochumenu-0.5.0.apk",
+  "sha256": "6bedaa5ee40414d4a4964fa39e9fc11d14a94f718325fa6948dc3e20b40033e4",
+  "octets": 3120829
 }
