@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "0.3.0",
-  "notes": "Favoris : un cœur sur chaque recette et un onglet pour les retrouver. J'aime ou j'aime pas, chacun le sien : les prochains menus en tiennent compte. Les pouces remplacent les étoiles, vos notes sont gardées.",
-  "apk": "https://raw.githubusercontent.com/GochuHomme/gochu-maj/main/gochumenu/gochumenu-0.3.0.apk",
-  "sha256": "50f1f233d53cdfc76a325410e4a17819899b99a8cbb8fb4cd2720819d2992cf9",
-  "octets": 3081753
+  "versionCode": 6,
+  "versionName": "0.4.0",
+  "notes": "14 nouvelles recettes, avec des émincés, de l'effiloché, des lardons et des râpés végétaux. 17 prix vus en magasin remplacent des estimations. Les menus varient davantage dans la limite du budget. À installer sur les deux téléphones avant de proposer une nouvelle semaine.",
+  "apk": "https://raw.githubusercontent.com/GochuHomme/gochu-maj/main/gochumenu/gochumenu-0.4.0.apk",
+  "sha256": "9950f7f28a7abf6a02651e3a7baf063841d1032c8b12e2d6bde80ab4e3128a8c",
+  "octets": 3104017
 }
