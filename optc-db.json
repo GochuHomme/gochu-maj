@@ -1,10 +1,10 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "notes": "La bulle lit la page « Taux d'obtention » d'un portail : ouvre-la dans le jeu, touche la bulle, « Lire les taux d'un portail », puis fais défiler jusqu'en bas. Drop rate montre alors les persos boostés et calcule avec les vrais taux.",
-  "apk": "https://raw.githubusercontent.com/GochuHomme/gochu-maj/main/optc-db/optc-db-1.8-9.maj",
+  "versionCode": 10,
+  "versionName": "1.9",
+  "notes": "- Ajout : les persos doubles sont reconnus quand le jeu n'en montre qu'un seul côté, et le bon côté est envoyé au calculateur.\n- Ajout : la bulle reconnaît seule une formation de la Fête des Pirates, même si tu touches « Copier la team ».\n- Correction : le capitaine est maintenant lu malgré son icône animée.\n- Correction : chaque support est rattaché au bon perso sur l'écran « Modifier l'équipe ».\n- Correction : une place vide chez les titulaires PvP ne décale plus les réserves.\n- Changement : une team se lit au moins 30 fois plus vite sur ces deux écrans.",
+  "apk": "https://raw.githubusercontent.com/GochuHomme/gochu-maj/main/optc-db/optc-db-1.9-10.maj",
   "chiffre": true,
-  "sha256": "27f856a7ca475da14a2ec8d627678cc60c47073b262a34b31c00a269cbadc028",
-  "octets": 3534393,
+  "sha256": "b3680634347a42b1ec0ea981a99445e9755feb67588a64eb50d2f697ca7089ee",
+  "octets": 3817017,
   "signature": "14029195bc752e199aaed0a8f647fa3b1e3d3aff2281488c4e042136541c362f"
 }
