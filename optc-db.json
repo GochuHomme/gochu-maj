@@ -1,10 +1,10 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "notes": "La création d'équipe automatique du PvP est retirée et Drops passe dans le menu Plus. Drop rate : les vrais taux du jeu remplacent les estimations pour la partie 1 du portail du Nouvel An.",
-  "apk": "https://raw.githubusercontent.com/GochuHomme/gochu-maj/main/optc-db/optc-db-1.7-8.maj",
+  "versionCode": 9,
+  "versionName": "1.8",
+  "notes": "La bulle lit la page « Taux d'obtention » d'un portail : ouvre-la dans le jeu, touche la bulle, « Lire les taux d'un portail », puis fais défiler jusqu'en bas. Drop rate montre alors les persos boostés et calcule avec les vrais taux.",
+  "apk": "https://raw.githubusercontent.com/GochuHomme/gochu-maj/main/optc-db/optc-db-1.8-9.maj",
   "chiffre": true,
-  "sha256": "284f819ff7c30a6923fd66ab59325552e04855af9ec58fe1111d0299a164850c",
-  "octets": 3345843,
+  "sha256": "27f856a7ca475da14a2ec8d627678cc60c47073b262a34b31c00a269cbadc028",
+  "octets": 3534393,
   "signature": "14029195bc752e199aaed0a8f647fa3b1e3d3aff2281488c4e042136541c362f"
 }
