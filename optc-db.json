@@ -1,10 +1,10 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "notes": "Nouvel accueil avec tous les outils. Nouvel outil Drop rate : tes chances d'avoir un perso, multi par multi, avec un graphique. Guide PvP plus simple : recherche d'un perso, équipes comparées à ton CL et copie dans le team builder.",
-  "apk": "https://raw.githubusercontent.com/GochuHomme/gochu-maj/main/optc-db/optc-db-1.5-6.maj",
+  "versionCode": 7,
+  "versionName": "1.6",
+  "notes": "PvP : la page « Mon équipe » compose les meilleures équipes Rumble avec ton CL, d'après le guide.\nDrop rate : coche jusqu'à 8 persos pour les comparer et voir la chance de les avoir tous.",
+  "apk": "https://raw.githubusercontent.com/GochuHomme/gochu-maj/main/optc-db/optc-db-1.6-7.maj",
   "chiffre": true,
-  "sha256": "6fdd1122dbfc110ac0f6f43a7016144d72222176356826ec3945920cc1b92220",
-  "octets": 3341680,
+  "sha256": "e4bd2d4ed7c81a9ba301e6e56b519e913010a0d30cdd0e41cc145a35d5423f34",
+  "octets": 3497526,
   "signature": "14029195bc752e199aaed0a8f647fa3b1e3d3aff2281488c4e042136541c362f"
 }
