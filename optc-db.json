@@ -1,10 +1,10 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "notes": "PvP : la page « Mon équipe » compose les meilleures équipes Rumble avec ton CL, d'après le guide.\nDrop rate : coche jusqu'à 8 persos pour les comparer et voir la chance de les avoir tous.",
-  "apk": "https://raw.githubusercontent.com/GochuHomme/gochu-maj/main/optc-db/optc-db-1.6-7.maj",
+  "versionCode": 8,
+  "versionName": "1.7",
+  "notes": "La création d'équipe automatique du PvP est retirée et Drops passe dans le menu Plus. Drop rate : les vrais taux du jeu remplacent les estimations pour la partie 1 du portail du Nouvel An.",
+  "apk": "https://raw.githubusercontent.com/GochuHomme/gochu-maj/main/optc-db/optc-db-1.7-8.maj",
   "chiffre": true,
-  "sha256": "e4bd2d4ed7c81a9ba301e6e56b519e913010a0d30cdd0e41cc145a35d5423f34",
-  "octets": 3497526,
+  "sha256": "284f819ff7c30a6923fd66ab59325552e04855af9ec58fe1111d0299a164850c",
+  "octets": 3345843,
   "signature": "14029195bc752e199aaed0a8f647fa3b1e3d3aff2281488c4e042136541c362f"
 }
