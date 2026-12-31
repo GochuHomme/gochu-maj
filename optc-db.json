@@ -1,10 +1,10 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "notes": "Les mises à jour se font maintenant depuis l'appli, sans APK à télécharger.",
-  "apk": "https://raw.githubusercontent.com/GochuHomme/gochu-maj/main/optc-db/optc-db-1.4-5.maj",
+  "versionCode": 6,
+  "versionName": "1.5",
+  "notes": "Nouvel accueil avec tous les outils. Nouvel outil Drop rate : tes chances d'avoir un perso, multi par multi, avec un graphique. Guide PvP plus simple : recherche d'un perso, équipes comparées à ton CL et copie dans le team builder.",
+  "apk": "https://raw.githubusercontent.com/GochuHomme/gochu-maj/main/optc-db/optc-db-1.5-6.maj",
   "chiffre": true,
-  "sha256": "874f312fa9274afe3d4c5ff71bab8c5a41187337edcbd567c59c0ea2e41f0fd9",
-  "octets": 3291917,
+  "sha256": "6fdd1122dbfc110ac0f6f43a7016144d72222176356826ec3945920cc1b92220",
+  "octets": 3341680,
   "signature": "14029195bc752e199aaed0a8f647fa3b1e3d3aff2281488c4e042136541c362f"
 }
