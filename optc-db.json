@@ -1,10 +1,10 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
-  "notes": "- Ajout : les persos doubles sont reconnus quand le jeu n'en montre qu'un seul côté, et le bon côté est envoyé au calculateur.\n- Ajout : la bulle reconnaît seule une formation de la Fête des Pirates, même si tu touches « Copier la team ».\n- Correction : le capitaine est maintenant lu malgré son icône animée.\n- Correction : chaque support est rattaché au bon perso sur l'écran « Modifier l'équipe ».\n- Correction : une place vide chez les titulaires PvP ne décale plus les réserves.\n- Changement : une team se lit au moins 30 fois plus vite sur ces deux écrans.",
-  "apk": "https://raw.githubusercontent.com/GochuHomme/gochu-maj/main/optc-db/optc-db-1.9-10.maj",
+  "versionCode": 11,
+  "versionName": "1.10",
+  "notes": "- Nouvel onglet Événements : ce qui est en cours et ce qui arrive (Kizuna Clash, Treasure Map, aventure du roi des pirates, Fête des Pirates, Blitz Battle…), avec les dates à l'heure de ton téléphone\n- Une fiche par événement : combats, niveaux, règles, et les persos bonus que tu as dans ton CL\n- Règles à côté du jeu : la bulle ouvre la fiche sur le côté de l'écran. Une languette la replie, et tu peux la déplacer, l'élargir ou la changer de côté\n- Garder cet écran : la bulle photographie un écran du jeu, comme les actions d'un boss, et le garde sur le côté pendant que tu montes ta team\n- Si Android coupe la lecture de l'écran, les règles restent affichées\n- Le calendrier se met à jour sans nouvelle version",
+  "apk": "https://raw.githubusercontent.com/GochuHomme/gochu-maj/main/optc-db/optc-db-1.10-11.maj",
   "chiffre": true,
-  "sha256": "b3680634347a42b1ec0ea981a99445e9755feb67588a64eb50d2f697ca7089ee",
-  "octets": 3817017,
+  "sha256": "794954c76994c74514da83742f796816ffab1244a1d7bd87f2b16f580d4c86c8",
+  "octets": 3850563,
   "signature": "14029195bc752e199aaed0a8f647fa3b1e3d3aff2281488c4e042136541c362f"
 }
