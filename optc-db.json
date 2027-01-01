@@ -1,10 +1,10 @@
 {
-  "versionCode": 12,
-  "versionName": "1.11",
-  "notes": "- Lire les infos stratégiques : ouvre cette page dans le jeu, lance la lecture depuis la bulle et fais défiler. L'appli recopie tout le déroulé du niveau, avec les icônes et les étiquettes d'OPTC\n- Nouvelle fenêtre posée sur le jeu : les lignes longues passent à la ligne, plus rien ne défile de côté. Glisse la barre du haut pour la déplacer, le coin pour changer sa taille, A− et A+ pour le texte\n- Sous chaque effet ennemi, le nombre de persos de ton CL qui l'annulent. Touche-le pour voir leurs portraits\n- Chaque niveau lu est gardé : tu le retrouves sans repasser par le jeu\n- Le texte des fiches d'événement ne s'affiche plus sur le jeu\n- Nouvel outil Contres, dans Plus : choisis un effet et un nombre de tours, l'appli montre tes persos qui l'annulent\n- optc.wiki est accessible depuis Plus\n- Supprimer un écran gardé demande maintenant de toucher deux fois",
-  "apk": "https://raw.githubusercontent.com/GochuHomme/gochu-maj/main/optc-db/optc-db-1.11-12.maj",
+  "versionCode": 13,
+  "versionName": "1.12",
+  "notes": "- Drop rate montre maintenant tous les portails à gemmes du jeu, ouverts ou à venir, même quand leurs taux ne sont pas encore connus\n- Nouveau bloc « Le portail en détail » : dates et heures, prix, garantie de chaque multi, cadeaux et persos mis en avant, partie par partie\n- Ajout des 10 multis gratuites du Super Sugofest, avec le jour d'ouverture de chacune\n- Un portail sans taux devient calculable dès que la bulle a lu sa page « Taux d'obtention » : ses multis garanties sont déjà en place\n- Le détail multi par multi affiche aussi les cadeaux\n- Les portails et les parties pas encore ouverts sont signalés, et les portails finis passent en dernier\n- Correction : la garantie de la multi 12 de la Fête des Pirates Skypiea",
+  "apk": "https://raw.githubusercontent.com/GochuHomme/gochu-maj/main/optc-db/optc-db-1.12-13.maj",
   "chiffre": true,
-  "sha256": "286390b2a2faa5d5fee18ec8bb51db13bc9bc21fc78392acc0e30bfbdd5a8fe3",
-  "octets": 3986297,
+  "sha256": "8ceadd05f98613474fc133a522f4c9a650628174d6caa26493e15b03194aed1c",
+  "octets": 3990393,
   "signature": "14029195bc752e199aaed0a8f647fa3b1e3d3aff2281488c4e042136541c362f"
 }
