@@ -1,0 +1,10 @@
+{
+  "versionCode": 2,
+  "versionName": "0.2.0",
+  "notes": "- Nouveau style : corps dessiné aux muscles allumés, une couleur par type de séance, formes rondes.\n- Questionnaire : but, niveau, jours, durée, matériel, muscles à privilégier, mouvements à éviter.\n- Trois programmes proposés avec leur raison, et un catalogue de 14 programmes.\n- Charges calculées à chaque séance, avec la raison. Tu peux refuser.\n- 15 parcours au poids du corps, du plus facile au plus difficile.\n- Après 14 jours sans séance, reprise avec 10 % de moins si tu veux.\n- Historique : tes dernières séances restent visibles en début de mois.",
+  "apk": "https://raw.githubusercontent.com/GochuHomme/gochu-maj/main/gochufit/gochufit-0.2.0-2.maj",
+  "chiffre": true,
+  "sha256": "fd6ba66fb40e29c4273aca16c8d74987556adaa09d93a467ad85fb17f29f6d35",
+  "octets": 16489621,
+  "signature": "f203a57a7c9cf229ae8e58f1512f820130b7104d2dce5b80f630b67283727f51"
+}
